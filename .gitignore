@@ -1,8 +1,21 @@
-
-# Playwright
+# Node
 node_modules/
+
+# Playwright artifacts
 /test-results/
 /playwright-report/
 /blob-report/
 /playwright/.cache/
 /playwright/.auth/
+
+# Environment secrets — commit only .env.example
+.env
+.env.*
+!.env.example
+
+# TypeScript build output
+dist/
+
+# OS
+.DS_Store
+Thumbs.db
